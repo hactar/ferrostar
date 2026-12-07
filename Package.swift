@@ -10,8 +10,8 @@ let binaryTarget = Target.binaryTarget(
     path: "Binaries/libferrostar-rs.xcframework.zip"
 )
 let maplibreSwiftUIDSLPackage = Package.Dependency.package(
-    url: "https://github.com/hactar/swiftui-dsl.git",
-    branch: "pr/bikemap-integration"
+    url: "https://github.com/maplibre/swiftui-dsl.git",
+    from: "0.29.0"
 )
 
 let package = Package(

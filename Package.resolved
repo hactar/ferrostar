@@ -39,10 +39,10 @@
     {
       "identity" : "swiftui-dsl",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/hactar/swiftui-dsl.git",
+      "location" : "https://github.com/maplibre/swiftui-dsl.git",
       "state" : {
-        "branch" : "pr/bikemap-integration",
-        "revision" : "8aa22cb82fc2c46904380dc6d09b4d92ed81e014"
+        "revision" : "74270748748c2041ec0093e89998a0905ab42393",
+        "version" : "0.29.0"
       }
     },
     {
