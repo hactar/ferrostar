@@ -2,7 +2,7 @@ lints.workspace = true
 
 [package]
 name = "ferrostar"
-version = "0.59.0"
+version = "0.60.0"
 readme = "README.md"
 description = "The core of modern turn-by-turn navigation."
 keywords = ["navigation", "routing", "valhalla", "osrm"]
@@ -58,7 +58,7 @@ approx = "0.5.1"
 assert-json-diff = "2.0.2"
 proptest = { version = "1.11.0", default-features = false }
 insta = { version = "1.47.2", features = ["json", "yaml", "redactions"] }
-rstest = "0.27.0"
+rstest = "0.28.0"
 wasm-bindgen-test = "0.3"
 
 # Temp hack until proptest, tempfile, and uniffi upgrade to getrandom 0.4
