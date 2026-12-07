@@ -5,23 +5,20 @@ without a sibling checkout or an installed Rust toolchain.
 The archive is committed directly to this integration branch.
 It does not require Git LFS, a GitHub release, or a separate artifact download.
 
-- Source revision: `55b90b8eb36fc4f6830a229fc365dbf798ba2466`.
-- Rust source tree (`git rev-parse HEAD:common`): `14705c1c3173aa75ced35d5658a1a5c78177a697`.
+- Source revision: `6e2720615871636016a08a5cdadc0dbb97aa432d`.
+- Rust source tree (`git rev-parse HEAD:common`): `22996140b0929056ef5f967f58b6dc659f5fe628`.
 - Rust compiler: `rustc 1.97.0 (2d8144b78 2026-07-07)`.
 - Build: `cd common && ./build-ios.sh`, using that compiler's installed iOS targets.
 - Platforms: arm64 iOS device; arm64 and x86_64 iOS Simulator.
-- Archive SHA-256: `201abd768e1213088183cdb2eb0442121fe447ac5861b90b9da322db9726f56c`.
-- `common/Cargo.lock` SHA-256: `e527c7c2fe8a565431780e5f374145918a92876ba227e27f62c99a550af5eca3`.
+- Archive SHA-256: `5a67e1bc163152f701bcb09e75802740f847d9f29e1b7bc64e9b0f6ea8d3dca6`.
+- `common/Cargo.lock` SHA-256: `a301b9d73118ed07a78f946ba418019a645cdc9f90c6887a863c0b0fbef6e02d`.
 - Generated Swift bindings SHA-256: `d3132184a3e43cd507d3464cdb7576b5372fc7b0e266c1045f1b5e306abc9c67`.
 
-The rebuild left the committed generated Swift bindings unchanged.
-The selected sources include the short-tail step-exit and JSON round-trip fixes.
-Using the upstream 0.59.0 artifact would omit those fixes.
-
-The 10 November 2026 refresh merges canonical upstream
-`6a03904eda084cc2a74840ee0b94d1003bb5f9e0`.
-Neither the combined `common` source tree nor `apple/Sources/UniFFI` changed,
-so this archive still matches the selected Rust sources and Swift bindings.
+The 7 December 2026 refresh merges Ferrostar 0.60.0 at
+`689d77d25b7266f007b367f25bc6fa1252b77ef0`.
+The rebuilt core includes the integration branch's short-tail step-exit and
+JSON round-trip fixes. The generated Swift bindings are byte-for-byte identical
+to the previously committed bindings.
 
 When Rust sources or bindings change, rebuild and replace the archive together.
 From the repository root after the standard build:
