@@ -72,6 +72,11 @@ public struct DynamicallyOrientingNavigationView: View {
 
     public var body: some View {
         GeometryReader { geometry in
+            // A bottom sheet shortens the usable height without making room for
+            // two columns. Keep using the available width so side panels still count.
+            let insets = geometry.safeAreaInsets
+            let containerHeight = geometry.size.height + insets.top + insets.bottom
+
             ZStack {
                 NavigationMapView(
                     styleURL: styleURL,
@@ -90,7 +95,7 @@ public struct DynamicallyOrientingNavigationView: View {
                     userLayers
                 }
 
-                if geometry.isLandscape {
+                if geometry.size.width > containerHeight {
                     LandscapeNavigationOverlayView(
                         navigationState: navigationState,
                         speedLimit: speedLimitConfig.speedLimit,
